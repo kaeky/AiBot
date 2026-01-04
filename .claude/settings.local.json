@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install axios cheerio dotenv js-yaml pino pino-pretty)",
+      "Bash(npm install:*)",
+      "Bash(npm run test:kick:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File ./scripts/test-capture.ps1)",
+      "Bash(timeout 30 npm run test:detector:*)"
+    ]
+  }
+}
